@@ -1,6 +1,6 @@
 # Hello, programmers! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
 
-My name is **Mohamed**, I am a Software Developer, Systems & AI Enthusiast, and Electronics Maker. I build cross-platform applications, smart hardware, AI-powered vision solutions, and explore Linux server environments & cybersecurity!
+My name is **Mohamed**, I am a Software Developer, Game Developer, and Electronics & Robotics Maker. I enjoy building software, developing interactive 2D games, designing embedded systems, and bringing creative ideas to life through code and hardware.
 
 ---
 
@@ -12,32 +12,59 @@ My name is **Mohamed**, I am a Software Developer, Systems & AI Enthusiast, and 
 ![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=3776AB)
 ![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=c%2B%2B&logoColor=white&color=00599C)
 
+### 🌐 Web Development
+![](https://img.shields.io/badge/Markup-HTML5-informational?style=flat&logo=html5&logoColor=white&color=E34F26)
+![](https://img.shields.io/badge/Style-CSS3-informational?style=flat&logo=css3&logoColor=white&color=1572B6)
+![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=black&color=F7DF1E)
+
+### 🎮 Game Development
+![](https://img.shields.io/badge/Engine-Godot-informational?style=flat&logo=godotengine&logoColor=white&color=478CBF)
+![](https://img.shields.io/badge/Development-2D_Games-informational?style=flat&logo=gamedeveloper&logoColor=white&color=8E44AD)
+![](https://img.shields.io/badge/Concept-Game_Physics-informational?style=flat&logo=unity&logoColor=white&color=222C37)
+![](https://img.shields.io/badge/Concept-Gameplay_Mechanics-informational?style=flat&logo=gamepad&logoColor=white&color=E67E22)
+
 ### 🧠 Computer Vision & AI
 ![](https://img.shields.io/badge/AI-OpenCV-informational?style=flat&logo=opencv&logoColor=white&color=5C3EE8)
 ![](https://img.shields.io/badge/AI-Computer_Vision-informational?style=flat&logo=google-academic&logoColor=white&color=34A853)
 
-### 🛠️ Hardware & Embedded Systems
+### 🛠️ Hardware, Electronics & Robotics
 ![](https://img.shields.io/badge/Hardware-ESP32-informational?style=flat&logo=espressif&logoColor=white&color=E7352C)
 ![](https://img.shields.io/badge/Tools-PlatformIO-informational?style=flat&logo=platformio&logoColor=white&color=F3722C)
 ![](https://img.shields.io/badge/Tools-Arduino_IDE-informational?style=flat&logo=arduino&logoColor=white&color=00979D)
+![](https://img.shields.io/badge/Field-Robotics-informational?style=flat&logo=robotframework&logoColor=white&color=6C3483)
+![](https://img.shields.io/badge/Field-Embedded_Systems-informational?style=flat&logo=espressif&logoColor=white&color=E7352C)
 
-### 🐧 Systems, Servers & Security
+### 🐧 Systems, Linux & Cybersecurity
 ![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=FCC624)
-![](https://img.shields.io/badge/OS-arch-informational?style=flat&logo=archlinux&logoColor=white&color=51A2DA)
+![](https://img.shields.io/badge/OS-Arch_Linux-informational?style=flat&logo=archlinux&logoColor=white&color=51A2DA)
 ![](https://img.shields.io/badge/OS-Kali_Linux-informational?style=flat&logo=kalilinux&logoColor=white&color=557CDA)
 ![](https://img.shields.io/badge/Server-Ubuntu_Server-informational?style=flat&logo=ubuntu&logoColor=white&color=E95420)
 ![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2496ED)
-![](https://img.shields.io/badge/Security-Cybersecurity-informational?style=flat&logo=shodan&logoColor=white&color=Red)
+![](https://img.shields.io/badge/Field-Cybersecurity-informational?style=flat&logo=shodan&logoColor=white&color=red)
 
 ---
 
 ## 🚀 Current Projects & Interests
 
-- 📱 Developing cross-platform mobile and desktop applications using **Flutter & Dart**.
-- 👁️ Building **Computer Vision** & facial recognition scripts integrated with smart hardware using **OpenCV & Python**.
-- 🤖 Designing smart IoT and Robotics solutions powered by **ESP32** microcontrollers.
-- 🖥️ Managing home servers, cloud infrastructure, and **Docker** containers on **Linux**.
-- 🛡️ Exploring **Cybersecurity**, network analysis, and Linux administration (**Fedora / Kali**).
+- 📱 Building cross-platform applications using **Flutter & Dart**.
+- 🌐 Exploring web development and building interactive websites using **HTML, CSS & JavaScript**.
+- 🎮 Developing original **2D games with Godot**, exploring game physics, movement mechanics, recoil systems, and enemy interactions.
+- 🤖 Designing robotics and electronics projects using **ESP32, sensors, motors, and embedded C++**.
+- 🔌 Experimenting with hardware prototyping, circuit design, soldering, and hardware-software integration.
+- 👁️ Exploring **Computer Vision & AI** using Python and OpenCV.
+- 🐧 Customizing and managing Linux environments, especially **Arch Linux**.
+- 🛡️ Learning cybersecurity, networking, and Linux system administration.
+
+---
+
+## 🧩 Technical Skills
+
+- **Problem Solving** — Breaking down complex ideas into manageable solutions.
+- **Logical Thinking** — Designing algorithms and understanding program behavior.
+- **Hardware-Software Integration** — Connecting software with real-world electronic components.
+- **Prototyping** — Turning ideas into working experimental projects.
+- **Game Mechanics Development** — Implementing movement, physics, and interactive gameplay systems.
+- **Independent Learning** — Exploring technologies and building projects through experimentation.
 
 ---
 
@@ -45,7 +72,7 @@ My name is **Mohamed**, I am a Software Developer, Systems & AI Enthusiast, and 
 
 <p align="center">
   <a href="https://github.com/MOHA25865">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOHA25865&hide=html&title_color=ffffff&text_color=c9cacc&icon_color=02569B&bg_color=1d1f21&langs_count=5" />
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOHA25865&hide=html&title_color=ffffff&text_color=c9cacc&icon_color=02569B&bg_color=1d1f21&langs_count=7" />
   </a>
   <a href="https://github.com/MOHA25865">
     <img align="center" src="https://github-readme-stats.vercel.app/api?username=MOHA25865&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=02569B&bg_color=1d1f21" alt="Mohamed's GitHub Stats" />
@@ -55,6 +82,7 @@ My name is **Mohamed**, I am a Software Developer, Systems & AI Enthusiast, and 
 ---
 
 ## 📫 Connect with me
+
 <p align="left">
   <a href="https://github.com/MOHA25865" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
