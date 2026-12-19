@@ -23,7 +23,7 @@ My name is **Mohamed**, I am a Software Developer, Systems & AI Enthusiast, and 
 
 ### 🐧 Systems, Servers & Security
 ![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=FCC624)
-![](https://img.shields.io/badge/OS-Fedora-informational?style=flat&logo=fedora&logoColor=white&color=51A2DA)
+![](https://img.shields.io/badge/OS-arch-informational?style=flat&logo=fedora&logoColor=white&color=51A2DA)
 ![](https://img.shields.io/badge/OS-Kali_Linux-informational?style=flat&logo=kalilinux&logoColor=white&color=557CDA)
 ![](https://img.shields.io/badge/Server-Ubuntu_Server-informational?style=flat&logo=ubuntu&logoColor=white&color=E95420)
 ![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2496ED)
